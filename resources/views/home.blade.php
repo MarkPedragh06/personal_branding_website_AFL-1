@@ -1,7 +1,6 @@
 @extends('components.layout')
 
 @section('title', 'Mark Maramis | Personal Portfolio')
-@section('description', 'Meet Mark Maramis, an Information Technology student sharing his background, portfolio, and blog.')
 
 @section('content')
     <section id="intro" class="scroll-mt-24 bg-gradient-to-br from-sage via-cream to-clay-soft">
