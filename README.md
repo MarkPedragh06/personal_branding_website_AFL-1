@@ -58,4 +58,12 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 # personal_branding_website_AFL-1
 Mark Pedragh Andreas Moses Maramis - 1076012514013 | Tugas Personal Branding Website berbasis Laravel AFL 1 Mata Kuliah Web Development
->>>>>>> a5bec6cb38f1d3a531aed6520e8feadbd6d3e0f4
+
+## TENTANG PROJECT 
+Project merupakan hasil AFL 1 namun dengan beberapa perubahan untuk AFL 2, yakni pemanfaatan database MYSQL (sebelumnya array php), data dummy hasil generate dengan factory seeder, implementasi fitur CRUD dan comment, serta perubahan design UI yang lebih mencolok 
+
+## CARA MENJALANKAN
+website akan dimulai dengan tampilan welcome dengan tombol continue untuk menuju halaman home page. halaman home page akan berisi section about, portfolio dan blog. Pada section portfolio dan blog masing masing terdapat button view all yang akan menuju ke page masing-masing dimana user dapat melihat semua looping dari portfolio dan blog. selebihnya user dapat menambah project untuk portfolio serta menambahkan gambar dengan batas size 5MB, sama juga untuk blog page namun didalamnya user juga dapat menuliskan komentar. pada masing masing page terdapat juga fitur untuk search postingan berdasarkan kata dalam judul/isi konten atau category/technology yang disertakan post. 
+
+## PENGGUNAAN AI
+membantu dalam debugging serta design website (karena design bukan bidangku hehe)
