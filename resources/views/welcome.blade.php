@@ -73,7 +73,7 @@
 </head>
 <body>
     <h1>Welcome To My Website</h1>
-    <p>This is the welcome page of my personal branding website.</p>
+    <p>Click the button to go to the home page</p>
     
     <a href="{{ route('home') }}" class="btn">Continue</a>
 </body>
